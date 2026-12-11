@@ -32,8 +32,8 @@ pytest-asyncio==1.5.0
 pytest-cov==7.1.0
 python-dotenv==1.2.4
 PyYAML==6.0.4
-ruff==0.15.22
-SQLAlchemy==2.0.59
+ruff==0.17.6
+SQLAlchemy==2.1.10
 starlette==1.10.0
 typing-inspection==0.4.5
 typing_extensions==4.16.0
